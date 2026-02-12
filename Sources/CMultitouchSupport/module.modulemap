@@ -1,0 +1,5 @@
+module CMultitouchSupport {
+    header "include/MultitouchSupport.h"
+    link "MultitouchSupport"
+    export *
+}
